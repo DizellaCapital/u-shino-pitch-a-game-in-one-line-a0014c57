@@ -15,6 +15,8 @@ the write by reading it back. Stdlib only.
 import os
 
 LINE = "LAST NPC: you are the only villager who knows the hero is coming \u2014 hide the quest items, warn the chickens, survive the cutscene."
+# Byte note: the em dash above is 3 bytes in UTF-8, so the line is 129
+# characters but 131 bytes — bytes are the tie-break, so keep it short.
 
 
 def main():
